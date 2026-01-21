@@ -52,7 +52,7 @@ const Home = () => {
 
             <div className="flex flex-col sm:flex-row gap-4 pt-4">
               {/* TRAPEZIUM BUTTONS (.clip-trap) */}
-              <a href="tel:3304153540" className="clip-trap flex items-center justify-center gap-2 bg-[var(--primary)] text-[var(--bg-main)] px-8 py-4 font-black text-lg hover-lift">
+              <a href="tel:+12083912136" className="clip-trap flex items-center justify-center gap-2 bg-[var(--primary)] text-[var(--bg-main)] px-8 py-4 font-black text-lg hover-lift">
                 <PhoneCall size={20} />
                 CALL DISPATCH
               </a>
